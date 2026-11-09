@@ -233,45 +233,26 @@ quantumflake/
   </tbody>
 </table>
 
-## License
+## Citation
 
-MIT
-
-## Citations
+If you find this work useful, please cite:
 
 ```bibtex
-@misc{nguyen2026qupaintphysicsawareinstructiontuning,
-  title={QuPAINT: Physics-Aware Instruction Tuning Approach to Quantum Material Discovery},
-  author={Xuan-Bac Nguyen and Hoang-Quan Nguyen and Sankalp Pandey and Tim Faltermeier and Nicholas Borys and Hugh Churchill and Khoa Luu},
-  year={2026},
-  eprint={2602.17478},
-  archivePrefix={arXiv},
-  primaryClass={cs.CV},
-  url={https://arxiv.org/abs/2602.17478},
+@misc{pandey2026openqlawagenticaiassistant,
+      title={OpenQlaw: An Agentic AI Assistant for Analysis of 2D Quantum Materials},
+      author={Sankalp Pandey and Thanh-Dat Truong and Xuan-Bac Nguyen and Hoang-Quan Nguyen and Tim Faltermeier and Nicholas Borys and Hugh Churchill and Khoa Luu},
+      year={2026},
+      eprint={2603.17043},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2603.17043},
 }
-
-@article{pandey2025cliff,
-  title={CLIFF: Continual Learning for Incremental Flake Features in 2D Material Identification},
-  author={Pandey, Sankalp and Nguyen, Xuan Bac and Borys, Nicholas and Churchill, Hugh and Luu, Khoa},
-  journal={arXiv preprint arXiv:2508.17261},
-  year={2025}
-}
-
-@article{nguyen2025varphi,
-  title={$$\backslash$varphi $-Adapt: A Physics-Informed Adaptation Learning Approach to 2D Quantum Material Discovery},
-  author={Nguyen, Hoang-Quan and Nguyen, Xuan Bac and Pandey, Sankalp and Faltermeier, Tim and Borys, Nicholas and Churchill, Hugh and Luu, Khoa},
-  journal={arXiv preprint arXiv:2507.05184},
-  year={2025}
-}
-
-@ARTICLE{10684707,
-  author={Nguyen, Xuan Bac and Bisht, Apoorva and Thompson, Benjamin and Churchill, Hugh and Luu, Khoa and Khan, Samee U.},
-  journal={IEEE Access},
-  title={Two-Dimensional Quantum Material Identification via Self-Attention and Soft-Labeling in Deep Learning},
-  year={2024},
-  volume={12},
-  number={},
-  pages={139683-139691},
-  keywords={Microscopy;Optical imaging;Optical microscopy;Substrates;Quantum materials;Image color analysis;Annotations;Deep learning;Computer vision;Quantum material;2D flake detection;deep learning;computer vision;identification},
-  doi={10.1109/ACCESS.2024.3465221}}
 ```
+
+## Related work from our labs
+
+- X.-B. Nguyen, H.-Q. Nguyen, S. Pandey, T. Faltermeier, N. Borys, H. Churchill, K. Luu. *QuPAINT: Physics-Aware Instruction Tuning Approach to Quantum Material Discovery.* CVPR Findings, 2026. [[CVF](https://openaccess.thecvf.com/content/CVPR2026F/papers/Nguyen_QuPAINT_Physics-Aware_Instruction_Tuning_Approach_to_Quantum_Material_Discovery_CVPRF_2026_paper.pdf)]
+- S. Pandey, X. B. Nguyen, N. Borys, H. Churchill, K. Luu. *CLIFF: Continual Learning for Incremental Flake Features in 2D Material Identification.* NeurIPS Workshop, 2025. [[arXiv](https://arxiv.org/abs/2508.17261)]
+- H.-Q. Nguyen, X. B. Nguyen, S. Pandey, T. Faltermeier, N. Borys, H. Churchill, K. Luu. *φ-Adapt: A Physics-Informed Adaptation Learning Approach to 2D Quantum Material Discovery.* [[arXiv](https://arxiv.org/abs/2507.05184)]
+- X. B. Nguyen, A. Bisht, B. Thompson, H. Churchill, K. Luu, S. U. Khan. *Two-Dimensional Quantum Material Identification via Self-Attention and Soft-Labeling in Deep Learning.* IEEE Access, vol. 12, 2024. [[IEEE](https://doi.org/10.1109/ACCESS.2024.3465221)]
+
