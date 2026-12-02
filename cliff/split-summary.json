@@ -1,0 +1,48 @@
+{
+  "seed": 42,
+  "source_groups": 2070,
+  "counts": {
+    "train": {
+      "Few_BN": 64,
+      "Mono_BN": 7,
+      "Thick_BN": 194,
+      "Few_Graphene": 1327,
+      "Mono_Graphene": 1162,
+      "Thick_Graphene": 530,
+      "Few_MoS2": 305,
+      "Mono_MoS2": 151,
+      "Thick_MoS2": 42,
+      "Few_WTe2": 357,
+      "Mono_WTe2": 89,
+      "Thick_WTe2": 195
+    },
+    "test": {
+      "Few_BN": 23,
+      "Mono_BN": 3,
+      "Thick_BN": 68,
+      "Few_Graphene": 357,
+      "Mono_Graphene": 369,
+      "Thick_Graphene": 170,
+      "Few_MoS2": 106,
+      "Mono_MoS2": 52,
+      "Thick_MoS2": 20,
+      "Few_WTe2": 103,
+      "Mono_WTe2": 31,
+      "Thick_WTe2": 66
+    },
+    "val": {
+      "Few_BN": 24,
+      "Mono_BN": 3,
+      "Thick_BN": 70,
+      "Few_Graphene": 397,
+      "Mono_Graphene": 355,
+      "Thick_Graphene": 175,
+      "Few_MoS2": 112,
+      "Mono_MoS2": 46,
+      "Thick_MoS2": 15,
+      "Few_WTe2": 122,
+      "Mono_WTe2": 28,
+      "Thick_WTe2": 62
+    }
+  }
+}
